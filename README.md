@@ -46,7 +46,7 @@ I designed and shipped **Nota**: NestJS/Next.js, PostgreSQL, real-time collabora
 
 Earlier I automated business workflows end-to-end - email ingestion, multi-language OCR, and resilient batch pipelines - containerized with Docker for reproducible internal deployment ([AOP-email-automatization](https://github.com/PavelMenshov/AOP-email-automatization)).
 
-Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/iot-aws-pipeline) - a local-first IoT telemetry lab (device-sim -> Mosquitto -> ingest) that I am taking toward LocalStack, AWS, and Terraform - and keeping notes in [cloud-labs](https://github.com/PavelMenshov/cloud-labs).
+Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/iot-aws-pipeline) - a local-first IoT telemetry lab (device-sim -> Mosquitto -> ingest) that I am taking toward LocalStack, AWS, and Terraform.
 
 <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider-v2.png" alt="" width="100%" />
 
@@ -77,11 +77,6 @@ Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/io
     <td width="50%">
       <a href="https://github.com/PavelMenshov/nota-case-study">
         <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-nota-v2.png" alt="nota-case-study" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/PavelMenshov/cloud-labs">
-        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-labs-v2.png" alt="cloud-labs" width="100%" />
       </a>
     </td>
   </tr>
