@@ -1,27 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
-  <rect width="1200" height="220" fill="#0F1113"/>
-  <line x1="100" y1="110" x2="1100" y2="110" stroke="#3A3F45" stroke-width="3"/>
-  <g fill="#D0D4D8">
-    <circle cx="220" cy="110" r="10"/>
-    <circle cx="500" cy="110" r="10"/>
-    <circle cx="780" cy="110" r="10"/>
-    <circle cx="1000" cy="110" r="10"/>
-  </g>
-  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" text-anchor="middle">
-    <text x="220" y="70" fill="#F5F6F7" font-size="18" font-weight="700">AOP</text>
-    <text x="220" y="150" fill="#8B9198" font-size="14">Email automation</text>
-    <text x="220" y="172" fill="#6B727A" font-size="12">past</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <rect width="1200" height="280" fill="#0F1113"/>
+  <text x="48" y="42" fill="#8B9198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" letter-spacing="2">RECENT WORK</text>
 
-    <text x="500" y="70" fill="#F5F6F7" font-size="18" font-weight="700">Nota</text>
-    <text x="500" y="150" fill="#8B9198" font-size="14">Product + Docker</text>
-    <text x="500" y="172" fill="#6B727A" font-size="12">past</text>
+  <line x1="80" y1="140" x2="1120" y2="140" stroke="#3A3F45" stroke-width="2"/>
 
-    <text x="780" y="70" fill="#F5F6F7" font-size="18" font-weight="700">SmartAge</text>
-    <text x="780" y="150" fill="#8B9198" font-size="14">Embedded + cloud</text>
-    <text x="780" y="172" fill="#6B727A" font-size="12">May-Aug 2026</text>
+  <!-- AOP -->
+  <circle cx="180" cy="140" r="9" fill="#D0D4D8"/>
+  <text x="180" y="88" text-anchor="middle" fill="#F5F6F7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700">Arc Orient Pacific</text>
+  <text x="180" y="178" text-anchor="middle" fill="#A8ADB4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13">Oct 2025 - Feb 2026</text>
+  <text x="180" y="200" text-anchor="middle" fill="#8B9198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12">email compliance · Docker · automation</text>
 
-    <text x="1000" y="70" fill="#F5F6F7" font-size="18" font-weight="700">WIM</text>
-    <text x="1000" y="150" fill="#8B9198" font-size="14">Marketing Agency</text>
-    <text x="1000" y="172" fill="#A8ADB4" font-size="12">current</text>
-  </g>
+  <!-- Nota -->
+  <circle cx="460" cy="140" r="9" fill="#D0D4D8"/>
+  <text x="460" y="88" text-anchor="middle" fill="#F5F6F7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700">Nota</text>
+  <text x="460" y="178" text-anchor="middle" fill="#A8ADB4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13">Sep 2025 - Aug 2026</text>
+  <text x="460" y="200" text-anchor="middle" fill="#8B9198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12">prod platform · ~1k DAU · Docker ops</text>
+
+  <!-- SmartAge -->
+  <circle cx="740" cy="140" r="9" fill="#D0D4D8"/>
+  <text x="740" y="88" text-anchor="middle" fill="#F5F6F7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700">SmartAge</text>
+  <text x="740" y="178" text-anchor="middle" fill="#A8ADB4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13">May 2026 - Aug 2026</text>
+  <text x="740" y="200" text-anchor="middle" fill="#8B9198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12">MQTT/telemetry · IaC · firmware</text>
+
+  <!-- WIM -->
+  <circle cx="1020" cy="140" r="10" fill="#F5F6F7"/>
+  <circle cx="1020" cy="140" r="16" fill="none" stroke="#F5F6F7" stroke-width="1.5" opacity="0.45"/>
+  <text x="1020" y="88" text-anchor="middle" fill="#F5F6F7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700">WIM Marketing Agency</text>
+  <text x="1020" y="178" text-anchor="middle" fill="#D0D4D8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13">Aug 2026 - now</text>
+  <text x="1020" y="200" text-anchor="middle" fill="#A8ADB4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12">FastAPI · Docker · client ops</text>
 </svg>

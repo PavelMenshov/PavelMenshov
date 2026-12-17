@@ -1,7 +1,7 @@
 <!-- Assets: use raw.githubusercontent.com so the profile page always loads images -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/banner.png" alt="Pavel Menshov" width="100%" />
+  <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/banner-v2.png" alt="Pavel Menshov" width="100%" />
 </div>
 
 <br/>
@@ -32,7 +32,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider.png" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider-v2.png" alt="" width="100%" />
 
 ### About
 
@@ -48,15 +48,15 @@ Earlier I automated business workflows end-to-end - email ingestion, multi-langu
 
 Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/iot-aws-pipeline) - a local-first IoT telemetry lab (device-sim -> Mosquitto -> ingest) that I am taking toward LocalStack, AWS, and Terraform - and keeping notes in [cloud-labs](https://github.com/PavelMenshov/cloud-labs).
 
-<img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider.png" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider-v2.png" alt="" width="100%" />
 
 ### Path
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/timeline.png" alt="AOP to Nota to SmartAge to WIM" width="100%" />
+  <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/timeline-v2.png" alt="AOP to Nota to SmartAge to WIM" width="100%" />
 </div>
 
-<img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider.png" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider-v2.png" alt="" width="100%" />
 
 ### Projects
 
@@ -64,30 +64,30 @@ Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/io
   <tr>
     <td width="50%">
       <a href="https://github.com/PavelMenshov/iot-aws-pipeline">
-        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-iot.png" alt="iot-aws-pipeline" width="100%" />
+        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-iot-v2.png" alt="iot-aws-pipeline" width="100%" />
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/PavelMenshov/AOP-email-automatization">
-        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-aop.png" alt="AOP-email-automatization" width="100%" />
+        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-aop-v2.png" alt="AOP-email-automatization" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/PavelMenshov/nota-case-study">
-        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-nota-2.png" alt="nota-case-study" width="100%" />
+        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-nota-v2.png" alt="nota-case-study" width="100%" />
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/PavelMenshov/cloud-labs">
-        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-labs.png" alt="cloud-labs" width="100%" />
+        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-labs-v2.png" alt="cloud-labs" width="100%" />
       </a>
     </td>
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider.png" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider-v2.png" alt="" width="100%" />
 
 ### Stack
 
