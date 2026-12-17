@@ -63,8 +63,8 @@ Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/io
 <table align="center" width="100%">
   <tr>
     <td width="50%">
-      <a href="https://github.com/PavelMenshov/iot-aws-pipeline">
-        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-iot-v2.png" alt="iot-aws-pipeline" width="100%" />
+      <a href="https://github.com/PavelMenshov/wim-marketing-platform">
+        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-wim-v2.png" alt="wim-marketing-platform" width="100%" />
       </a>
     </td>
     <td width="50%">
@@ -77,6 +77,11 @@ Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/io
     <td width="50%">
       <a href="https://github.com/PavelMenshov/nota-case-study">
         <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-nota-v2.png" alt="nota-case-study" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/PavelMenshov/iot-aws-pipeline">
+        <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/card-iot-v2.png" alt="iot-aws-pipeline" width="100%" />
       </a>
     </td>
   </tr>

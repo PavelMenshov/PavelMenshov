@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+  <rect width="640" height="280" rx="16" fill="#14171A"/>
+  <rect x="0" y="0" width="6" height="280" fill="#D0D4D8"/>
+  <text x="36" y="52" fill="#8B9198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" letter-spacing="2">FEATURED · CASE STUDY</text>
+  <text x="36" y="108" fill="#F5F6F7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700">wim-marketing-platform</text>
+  <text x="36" y="148" fill="#A8ADB4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16">Live WIM Marketing site + staff dashboard case study.</text>
+  <text x="36" y="172" fill="#A8ADB4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16">Docs only. FastAPI, Docker, Postgres/Redis, Cloudflare.</text>
+  <text x="36" y="240" fill="#C8CCD1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15">Open on GitHub →</text>
+</svg>
