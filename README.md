@@ -42,7 +42,7 @@ At **WIM Marketing Agency** I build and run backend/automation for client ops: F
 
 Previously at **SmartAge Intelligence** I was an Embedded & Cloud Infrastructure Engineer with a strong focus on the cloud side: multi-region MQTT/telemetry on Alibaba Cloud (EMQX, TLS, JWKS/HMAC auth, Let's Encrypt WS/WSS), Terraform/Docker IaC, healthchecks and ops runbooks, plus a private Tailscale mesh and LLM gateway path. I also owned the device edge in production - ESP32-S3 firmware (ESP-IDF, C++, FreeRTOS) with BLE, OTA, and TLS-secured Firebase/MQTT - so I understand the full path from hardware to broker.
 
-I designed and shipped **Nota** ([nota.college](https://nota.college)): NestJS/Next.js, PostgreSQL, real-time collaboration, and a full Docker deployment pipeline for a publicly reachable product with a student pilot around ~1,000 DAU. The application source stays private; the public architecture write-up is [nota-case-study](https://github.com/PavelMenshov/nota-case-study).
+I designed and shipped **Nota**: NestJS/Next.js, PostgreSQL, real-time collaboration, and a full Docker deployment pipeline for a publicly reachable product with a student pilot around ~1,000 DAU. The live product for the RU segment is now at [notria.ru](https://notria.ru). The application source stays private; the public architecture write-up is [nota-case-study](https://github.com/PavelMenshov/nota-case-study).
 
 Earlier I automated business workflows end-to-end - email ingestion, multi-language OCR, and resilient batch pipelines - containerized with Docker for reproducible internal deployment ([AOP-email-automatization](https://github.com/PavelMenshov/AOP-email-automatization)).
 
