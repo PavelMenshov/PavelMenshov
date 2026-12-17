@@ -1,34 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Pavel Menshov">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1A120C"/>
-      <stop offset="55%" stop-color="#2C2014"/>
-      <stop offset="100%" stop-color="#3D2A1A"/>
+      <stop offset="0%" stop-color="#0F1113"/>
+      <stop offset="55%" stop-color="#171A1D"/>
+      <stop offset="100%" stop-color="#22262B"/>
     </linearGradient>
     <linearGradient id="glow" x1="0" y1="0.5" x2="1" y2="0.5">
-      <stop offset="0%" stop-color="#C48A5A" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C48A5A" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#C48A5A" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#D0D4D8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D0D4D8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D0D4D8" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="mesh" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#F4DAC9" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#C48A5A" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#F5F6F7" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#A8ADB4" stop-opacity="0.22"/>
     </linearGradient>
   </defs>
 
   <rect width="1200" height="340" fill="url(#bg)"/>
 
-  <!-- soft right wash -->
-  <ellipse cx="980" cy="120" rx="320" ry="180" fill="#C48A5A" opacity="0.07"/>
-  <ellipse cx="1080" cy="260" rx="220" ry="120" fill="#F4DAC9" opacity="0.04"/>
+  <ellipse cx="980" cy="120" rx="320" ry="180" fill="#A8ADB4" opacity="0.08"/>
+  <ellipse cx="1080" cy="260" rx="220" ry="120" fill="#F5F6F7" opacity="0.04"/>
 
-  <!-- abstract broker / mesh lines -->
   <g stroke="url(#mesh)" stroke-width="1.5" fill="none">
     <path d="M720 70 L820 120 L920 90 L1020 150 L1120 110"/>
     <path d="M740 210 L840 170 L940 230 L1040 190 L1140 240"/>
     <path d="M780 120 L780 190 M920 90 L920 230 M1040 150 L1040 190"/>
   </g>
-  <g fill="#C48A5A" opacity="0.55">
+  <g fill="#C8CCD1" opacity="0.7">
     <circle cx="720" cy="70" r="4"/>
     <circle cx="820" cy="120" r="4"/>
     <circle cx="920" cy="90" r="5"/>
@@ -38,16 +36,15 @@
     <circle cx="1040" cy="190" r="3.5"/>
   </g>
 
-  <!-- accent rule -->
-  <rect x="72" y="118" width="72" height="3" rx="1.5" fill="#C48A5A"/>
+  <rect x="72" y="118" width="72" height="3" rx="1.5" fill="#D0D4D8"/>
 
-  <text x="72" y="108" fill="#D0B090" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" letter-spacing="4">HONG KONG</text>
+  <text x="72" y="108" fill="#9AA0A6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" letter-spacing="4">HONG KONG</text>
 
-  <text x="72" y="188" fill="#F4DAC9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="58" font-weight="700">Pavel Menshov</text>
+  <text x="72" y="188" fill="#F5F6F7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="58" font-weight="700">Pavel Menshov</text>
 
-  <text x="72" y="236" fill="#D8C0A8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24">Cloud/Infrastructure/DevOps</text>
+  <text x="72" y="236" fill="#C8CCD1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24">Cloud/Infrastructure/DevOps</text>
 
-  <text x="72" y="278" fill="#A88870" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16">brokers � containers � networking � production ops</text>
+  <text x="72" y="278" fill="#8B9198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16">brokers - containers - networking - production ops</text>
 
   <rect x="0" y="337" width="1200" height="3" fill="url(#glow)"/>
 </svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <rect width="1200" height="220" fill="#0F1113"/>
+  <line x1="100" y1="110" x2="1100" y2="110" stroke="#3A3F45" stroke-width="3"/>
+  <g fill="#D0D4D8">
+    <circle cx="220" cy="110" r="10"/>
+    <circle cx="500" cy="110" r="10"/>
+    <circle cx="780" cy="110" r="10"/>
+    <circle cx="1000" cy="110" r="10"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" text-anchor="middle">
+    <text x="220" y="70" fill="#F5F6F7" font-size="18" font-weight="700">AOP</text>
+    <text x="220" y="150" fill="#8B9198" font-size="14">Email automation</text>
+    <text x="220" y="172" fill="#6B727A" font-size="12">past</text>
+
+    <text x="500" y="70" fill="#F5F6F7" font-size="18" font-weight="700">Nota</text>
+    <text x="500" y="150" fill="#8B9198" font-size="14">Product + Docker</text>
+    <text x="500" y="172" fill="#6B727A" font-size="12">past</text>
+
+    <text x="780" y="70" fill="#F5F6F7" font-size="18" font-weight="700">SmartAge</text>
+    <text x="780" y="150" fill="#8B9198" font-size="14">Embedded + cloud</text>
+    <text x="780" y="172" fill="#6B727A" font-size="12">May-Aug 2026</text>
+
+    <text x="1000" y="70" fill="#F5F6F7" font-size="18" font-weight="700">WIM</text>
+    <text x="1000" y="150" fill="#8B9198" font-size="14">Marketing Agency</text>
+    <text x="1000" y="172" fill="#A8ADB4" font-size="12">current</text>
+  </g>
+</svg>

@@ -11,21 +11,21 @@
   <tr>
     <td>
       <a href="https://www.linkedin.com/in/pavel-menshov/">
-        <img src="https://img.shields.io/badge/LinkedIn-2C2014?style=for-the-badge&logo=linkedin&logoColor=F4DAC9&labelColor=C48A5A" alt="LinkedIn" />
+        <img src="https://img.shields.io/badge/LinkedIn-171A1D?style=for-the-badge&logo=linkedin&logoColor=F5F6F7&labelColor=3A3F45" alt="LinkedIn" />
       </a>
     </td>
     <td>
       <a href="mailto:pavelmenshov0507@gmail.com">
-        <img src="https://img.shields.io/badge/Email-2C2014?style=for-the-badge&logo=gmail&logoColor=F4DAC9&labelColor=8B5E3C" alt="Email" />
+        <img src="https://img.shields.io/badge/Email-171A1D?style=for-the-badge&logo=gmail&logoColor=F5F6F7&labelColor=2A2E33" alt="Email" />
       </a>
     </td>
     <td>
       <a href="https://github.com/PavelMenshov?tab=repositories">
-        <img src="https://img.shields.io/badge/Repos-2C2014?style=for-the-badge&logo=github&logoColor=F4DAC9&labelColor=5C4030" alt="Repos" />
+        <img src="https://img.shields.io/badge/Repos-171A1D?style=for-the-badge&logo=github&logoColor=F5F6F7&labelColor=0F1113" alt="Repos" />
       </a>
     </td>
     <td>
-      <img src="https://img.shields.io/badge/Open_to-Cloud%2FPlatform%2FDevOps-C48A5A?style=for-the-badge&labelColor=2C2014" alt="Open to Cloud/Platform/DevOps" />
+      <img src="https://img.shields.io/badge/Open_to-Cloud%2FPlatform%2FDevOps-D0D4D8?style=for-the-badge&labelColor=171A1D&color=3A3F45" alt="Open to Cloud/Platform/DevOps" />
     </td>
   </tr>
 </table>
@@ -38,7 +38,9 @@
 
 Cloud and infrastructure-minded engineer in Hong Kong. I ship production systems end-to-end - brokers, containers, networking, and the services that run on them. I work independently, care about infrastructure that stays up, and I am targeting cloud, platform, and DevOps roles where I can own deployability, networking, and production operations.
 
-At **SmartAge Intelligence** I am an Embedded & Cloud Infrastructure Engineer with a strong focus on the cloud side: multi-region MQTT/telemetry on Alibaba Cloud (EMQX, TLS, JWKS/HMAC auth, Let's Encrypt WS/WSS), Terraform/Docker IaC, healthchecks and ops runbooks, plus a private Tailscale mesh and LLM gateway path. I also own the device edge in production - ESP32-S3 firmware (ESP-IDF, C++, FreeRTOS) with BLE, OTA, and TLS-secured Firebase/MQTT - so I understand the full path from hardware to broker.
+At **WIM Marketing Agency** I build and run backend/automation for client ops: FastAPI services, Docker deploys, Postgres/Redis, Cloudflare, GitHub Actions-style CI, and integrations across Google/Meta/Mailchimp/Telegram so campaigns and approvals stay reproducible.
+
+Previously at **SmartAge Intelligence** I was an Embedded & Cloud Infrastructure Engineer with a strong focus on the cloud side: multi-region MQTT/telemetry on Alibaba Cloud (EMQX, TLS, JWKS/HMAC auth, Let's Encrypt WS/WSS), Terraform/Docker IaC, healthchecks and ops runbooks, plus a private Tailscale mesh and LLM gateway path. I also owned the device edge in production - ESP32-S3 firmware (ESP-IDF, C++, FreeRTOS) with BLE, OTA, and TLS-secured Firebase/MQTT - so I understand the full path from hardware to broker.
 
 I designed and shipped **Nota** ([nota.college](https://nota.college)): NestJS/Next.js, PostgreSQL, real-time collaboration, and a full Docker deployment pipeline for a publicly reachable product with a student pilot around ~1,000 DAU. The application source stays private; the public architecture write-up is [nota-case-study](https://github.com/PavelMenshov/nota-case-study).
 
@@ -51,7 +53,7 @@ Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/io
 ### Path
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/timeline.png" alt="Arc Orient Pacific to Nota to SmartAge" width="100%" />
+  <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/timeline.png" alt="AOP to Nota to SmartAge to WIM" width="100%" />
 </div>
 
 <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider.png" alt="" width="100%" />
@@ -92,8 +94,8 @@ Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/io
 <div align="center">
   <img src="https://skillicons.dev/icons?i=linux,docker,aws,terraform,python,ts,nodejs,postgres,githubactions,nginx&theme=dark" alt="Stack icons" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/MQTT-EMQX_%7C_Mosquitto-C48A5A?style=flat-square&labelColor=2C2014" alt="MQTT" />
-  <img src="https://img.shields.io/badge/IaC-Terraform_%7C_Docker-C48A5A?style=flat-square&labelColor=2C2014" alt="IaC" />
-  <img src="https://img.shields.io/badge/Cloud-Alibaba_Cloud_%7C_AWS-C48A5A?style=flat-square&labelColor=2C2014" alt="Cloud" />
-  <img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-C48A5A?style=flat-square&labelColor=2C2014" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/MQTT-EMQX_%7C_Mosquitto-D0D4D8?style=flat-square&labelColor=171A1D&color=3A3F45" alt="MQTT" />
+  <img src="https://img.shields.io/badge/IaC-Terraform_%7C_Docker-D0D4D8?style=flat-square&labelColor=171A1D&color=3A3F45" alt="IaC" />
+  <img src="https://img.shields.io/badge/Cloud-Alibaba_Cloud_%7C_AWS-D0D4D8?style=flat-square&labelColor=171A1D&color=3A3F45" alt="Cloud" />
+  <img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-D0D4D8?style=flat-square&labelColor=171A1D&color=3A3F45" alt="CI/CD" />
 </div>
