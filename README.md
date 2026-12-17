@@ -38,9 +38,9 @@
 
 Cloud and infrastructure-minded engineer in Hong Kong. I ship production systems end-to-end - brokers, containers, networking, and the services that run on them. I work independently, care about infrastructure that stays up, and I am targeting cloud, platform, and DevOps roles where I can own deployability, networking, and production operations.
 
-At **WIM Marketing Agency** I build and run backend/automation for client ops: FastAPI services, Docker deploys, Postgres/Redis, Cloudflare, GitHub Actions-style CI, and integrations across Google/Meta/Mailchimp/Telegram so campaigns and approvals stay reproducible.
+Most recently at **WIM Marketing Agency** (Aug-Nov 2026) I built and ran backend/automation for client ops: FastAPI services, Docker deploys, Postgres/Redis, Cloudflare, GitHub Actions-style CI, and integrations across Google/Meta/Mailchimp/Telegram so campaigns and approvals stay reproducible.
 
-Previously at **SmartAge Intelligence** I was an Embedded & Cloud Infrastructure Engineer with a strong focus on the cloud side: multi-region MQTT/telemetry on Alibaba Cloud (EMQX, TLS, JWKS/HMAC auth, Let's Encrypt WS/WSS), Terraform/Docker IaC, healthchecks and ops runbooks, plus a private Tailscale mesh and LLM gateway path. I also owned the device edge in production - ESP32-S3 firmware (ESP-IDF, C++, FreeRTOS) with BLE, OTA, and TLS-secured Firebase/MQTT - so I understand the full path from hardware to broker.
+Before that at **SmartAge Intelligence** I was an Embedded & Cloud Infrastructure Engineer with a strong focus on the cloud side: multi-region MQTT/telemetry on Alibaba Cloud (EMQX, TLS, JWKS/HMAC auth, Let's Encrypt WS/WSS), Terraform/Docker IaC, healthchecks and ops runbooks, plus a private Tailscale mesh and LLM gateway path. I also owned the device edge in production - ESP32-S3 firmware (ESP-IDF, C++, FreeRTOS) with BLE, OTA, and TLS-secured Firebase/MQTT - so I understand the full path from hardware to broker.
 
 I designed and shipped **Nota**: NestJS/Next.js, PostgreSQL, real-time collaboration, and a full Docker deployment pipeline for a publicly reachable product with a student pilot around ~1,000 DAU. The live product for the RU segment is now at [notria.ru](https://notria.ru). The application source stays private; the public architecture write-up is [nota-case-study](https://github.com/PavelMenshov/nota-case-study).
 
@@ -53,7 +53,7 @@ Outside work I am building [iot-aws-pipeline](https://github.com/PavelMenshov/io
 ### Path
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/timeline-v2.png" alt="AOP to Nota to SmartAge to WIM" width="100%" />
+  <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/timeline-v3.png" alt="AOP to Nota to SmartAge to WIM" width="100%" />
 </div>
 
 <img src="https://raw.githubusercontent.com/PavelMenshov/PavelMenshov/master/assets/divider-v2.png" alt="" width="100%" />

@@ -23,9 +23,8 @@
   <text x="740" y="200" text-anchor="middle" fill="#8B9198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12">MQTT/telemetry · IaC · firmware</text>
 
   <!-- WIM -->
-  <circle cx="1020" cy="140" r="10" fill="#F5F6F7"/>
-  <circle cx="1020" cy="140" r="16" fill="none" stroke="#F5F6F7" stroke-width="1.5" opacity="0.45"/>
+  <circle cx="1020" cy="140" r="9" fill="#D0D4D8"/>
   <text x="1020" y="88" text-anchor="middle" fill="#F5F6F7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700">WIM Marketing Agency</text>
-  <text x="1020" y="178" text-anchor="middle" fill="#D0D4D8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13">Aug 2026 - now</text>
-  <text x="1020" y="200" text-anchor="middle" fill="#A8ADB4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12">FastAPI · Docker · client ops</text>
+  <text x="1020" y="178" text-anchor="middle" fill="#A8ADB4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13">Aug 2026 - Nov 2026</text>
+  <text x="1020" y="200" text-anchor="middle" fill="#8B9198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12">FastAPI · Docker · client ops</text>
 </svg>
